@@ -13,6 +13,7 @@ python3 own_forum.py --url https://forum.example.com --user your-bot --topic 123
 ```
 
 - Use the key and the username your bot really uses. Moderator accounts get different answers.
+- A granular key with only `topics: write` works too. Discourse won't let it read the topic, so the script compares post ids instead of counting replies.
 - Make a fresh topic that only your team can see. The script leaves 3 to 6 short replies in it. If the category holds posts for approval, they go to the review queue instead.
 - The key goes only to the address you give, and a redirect stops the script. The results file has no key in it.
 
